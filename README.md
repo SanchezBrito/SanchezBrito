@@ -1,13 +1,12 @@
 # Hola, soy Álex 👋
 
-Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM). Estoy empezando en el mundo de la Inteligencia Artificial y aprendo haciendo pequeños proyectos con ayuda de IA.
+Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM). Aprendo haciendo proyectos propios, algunos con ayuda de IA.
 
-## Proyectos personales
+## Proyectos
 
-Apps e ideas que voy construyendo poco a poco para aprender.
-
-| Proyecto | Qué es | Pruébalo |
+| Proyecto | Qué es | Enlace |
 | --- | --- | --- |
-| [TripSplit](https://github.com/SanchezBrito/tripsplit) | App para repartir los gastos de un viaje en grupo. Hecha con Claude Code mientras aprendo React Native y TypeScript. | [Abrir](https://brito-06-tripsplit.expo.app) |
+| [TripSplit](https://github.com/SanchezBrito/tripsplit) | App para repartir los gastos de un viaje en grupo. Hecha con Claude Code mientras aprendo React Native y TypeScript. | [Probar la app](https://brito-06-tripsplit.expo.app) |
+| [TFG](https://github.com/SanchezBrito/tfg) | App Android para que los estudiantes se ayuden entre ellos. Mi proyecto de fin de ciclo de DAM, en Java con SQLite. | [Ver el código](https://github.com/SanchezBrito/tfg) |
 
 📍 Mataró (Barcelona)
