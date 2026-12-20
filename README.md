@@ -1,6 +1,6 @@
 # Hola, soy Álex 👋
 
-Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM). Aprendo haciendo proyectos propios, algunos con ayuda de IA.
+Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM). Soy curioso: me gusta tocar y saber un poco de todo.
 
 ## Proyectos
 
